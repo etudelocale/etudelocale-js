@@ -1,0 +1,18 @@
+{
+  "name": "etudelocale",
+  "version": "0.1.0",
+  "description": "Client for the Étude Locale API: isochrones, population, shops, openings and closures, business sale prices and trade benchmarks for France",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "files": ["index.js", "index.d.ts"],
+  "engines": { "node": ">=18" },
+  "sideEffects": false,
+  "keywords": ["isochrone", "france", "insee", "sirene", "population", "commerces", "places", "poi", "catchment-area", "geojson", "bodacc"],
+  "homepage": "https://etudelocale.fr/en/isochrone-api/",
+  "repository": { "type": "git", "url": "git+https://github.com/etudelocale/etudelocale-js.git" },
+  "bugs": { "url": "https://github.com/etudelocale/etudelocale-js/issues" },
+  "author": "Étude Locale <contact@etudelocale.fr> (https://etudelocale.fr)",
+  "license": "MIT"
+}
