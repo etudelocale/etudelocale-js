@@ -3,7 +3,7 @@
 JavaScript client for the [Étude Locale API](https://etudelocale.fr/en/isochrone-api/): isochrones with their residents, shops around an address, openings and closures, business sale prices and trade benchmarks, for mainland France. Node 18 or later, no dependencies, types included.
 
 ```bash
-npm install github:etudelocale/etudelocale-js
+npm install etudelocale
 ```
 
 [Get a free key](https://etudelocale.fr/carte-isochrone/api/compte/) (100 basic zones every month and 2 € of credit, no credit card), then set it as `ETUDELOCALE_CLE` or pass it to `new Client('el_…')`. Keep the key on your server: in a browser, every visitor can read it.
